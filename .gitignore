@@ -1,0 +1,24 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local environment files and credentials
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.secrets/
+.credentials/
+
+# Local deployment and editor/tooling files
+.vercel/
+.DS_Store
+*.log
